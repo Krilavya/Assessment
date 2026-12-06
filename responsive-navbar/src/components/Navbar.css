@@ -1,0 +1,172 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar-container {
+  width: 90%;
+  max-width: 1100px;
+  min-height: 75px;
+  margin: 20px auto;
+  padding: 15px 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* LOGO */
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #238b51;
+}
+
+/* NAVIGATION */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #238b51;
+}
+
+/* BUTTON */
+
+.account-btn {
+  background-color: #238b51;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.account-btn:hover {
+  background-color: #176b3b;
+}
+
+/* TABLET VIEW */
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+
+  .navbar-container {
+    width: 85%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+
+    background-color: #4a9f69;
+    padding: 18px;
+  }
+
+  .logo {
+    color: white;
+    font-size: 18px;
+  }
+
+  .nav-menu {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-links a {
+    color: white;
+    font-size: 12px;
+  }
+
+  .account-btn {
+    background-color: white;
+    color: #238b51;
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+}
+
+/* MOBILE VIEW */
+
+@media screen and (max-width: 600px) {
+
+  .navbar-container {
+    width: 85%;
+    max-width: 350px;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 20px;
+    padding: 20px 18px;
+
+    background-color: #4a9f69;
+  }
+
+  .logo {
+    color: white;
+    font-size: 18px;
+  }
+
+  .nav-menu {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .nav-links {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .nav-links a {
+    color: white;
+    font-size: 13px;
+  }
+
+  .account-btn {
+    background-color: white;
+    color: #238b51;
+
+    padding: 9px 15px;
+    font-size: 11px;
+  }
+}
